@@ -3,6 +3,9 @@
 
 mkdir -p dist/cjs dist/mjs
 
+# Remove trailing spaces copied from bundled dependencies.
+node -e "const fs = require('node:fs'); const file = 'dist/cjs/wallet.js'; fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace(/[\t ]+$/gm, ''));"
+
 echo '{"type": "commonjs"}' > dist/cjs/package.json
 echo '{"type": "module"}' > dist/mjs/package.json
 
