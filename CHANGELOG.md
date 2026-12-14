@@ -1,3 +1,9 @@
+## [6.4.0](https://github.com/theQRL/wallet.js/compare/v6.3.1...v6.4.0) (2026-12-14)
+
+### Features
+
+* bump @noble/hashes, @theqrl/mldsa87 and dev-deps ([bee1ec7](https://github.com/theQRL/wallet.js/commit/bee1ec794179611173740975f8a7fcc1dff19173))
+
 ## [6.3.1](https://github.com/theQRL/wallet.js/compare/v6.3.0...v6.3.1) (2026-11-28)
 
 ### Bug Fixes
